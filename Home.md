@@ -17,5 +17,5 @@ All of the tasks that I've done, planning to do, or currently being handled are 
 
 ### Web API in details
 
-'Fluent Validation' is used for validating models
+'Fluent Validation' is used for validating models.
 'Mapster' is a rapid and nice object mapper.
